@@ -22,3 +22,7 @@ erDiagram
         int age
     }
 ```
+
+<script>
+alert('Hello World!');
+</script>
