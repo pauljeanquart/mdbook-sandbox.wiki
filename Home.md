@@ -1,5 +1,9 @@
 Welcome to the mdbook-sandbox wiki!
 
+- [ ] checkbox 1
+- [x] checkbox 2
+- [ ] checkbox 3
+
 mermaid
 ```mermaid
 erDiagram
